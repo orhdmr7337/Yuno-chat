@@ -4,7 +4,7 @@ node_modules/
 **/node_modules/
 
 # Problematic directories (temporary exclusion)
-yuno-mobile/
+# yuno-mobile/
 
 # Production builds
 .next/
